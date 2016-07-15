@@ -4,7 +4,7 @@
 
 ## Configure HID Mode
 
-How to change the printer from ‘PRINTER’ mode to ‘HID’ mode.\
+How to change the printer from `PRINTER` mode to `HID` mode.\
 HID mode enables direct communication without requiring the installation
 of any Windows Driver software.
 
@@ -23,7 +23,7 @@ of any Windows Driver software.
 
 ## Configure PRINTER (aka Driver) Mode
 
-How to change the printer from ‘HID’ mode to ‘PRINTER’ mode.\
+How to change the printer from `HID` mode to `PRINTER` mode.\
 PRINTER mode enables driver communication requiring the installation of
 the Boca Windows Driver software.
 
