@@ -1,6 +1,6 @@
 9/11/2013
 
-![](./elo/media/image07.png)
+![](./media/elos-image07.png)
 
   ---------------------------------------------------------------------------
   **Hardware**          **Manufacturer / Part number**
@@ -31,18 +31,18 @@
 5.  Select Option: Change Advanced Reader Settings
 
 6.  Select Option: MagTek USB HID Data Format
-> ![](./elo/media/image09.png)
+> ![](./media/elos-image09.png)
 
 ## Disable Touch Sounds
 
 Adjust Elo Touch Settings Double click Elo icon from system tray
 
-> ![](./elo/media/image08.png)
+> ![](./media/elos-image08.png)
 
 ## Hide Virtual Keyboard
 
 Navigate Menu: **Start** -&gt; **Accessories** -&gt; **Ease Of Access** -&gt; **Ease of access center**
 
-![](./elo/media/image10.png)
+![](./media/elos-image10.png)
 
-![](./elo/media/image11.png)
+![](./media/elos-image11.png)
