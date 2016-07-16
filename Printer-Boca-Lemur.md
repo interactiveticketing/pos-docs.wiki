@@ -2,6 +2,12 @@
 
 ![](.//media/image02.jpg)
 
+## Install Driver
+
+1.  Turn off printer or unplug first.
+
+2.  Double-click `boca.bat` from the extracted zip `bocaprinterdrivers.zip`
+
 ## Disable Spooling
 
 1.  Navigate Menu: **Start** -&gt; **Devices and Printers**

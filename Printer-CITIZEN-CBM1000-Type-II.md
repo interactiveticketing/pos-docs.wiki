@@ -6,9 +6,7 @@ Updated: 8/28/2013
 
 Run the printer driver installer included in this package.
 
-1.  Double Click:
-
-    a.  `POS Setup Package\Printer\CITIZEN\CBM1000\cbm1000ii\_x32\_v1600.exe`
+1.  Double Click: `cbm1000ii_x32_v1600.exe`
 
 2.  Click ‘Next’ or ‘Install’ on each step until completed.
 

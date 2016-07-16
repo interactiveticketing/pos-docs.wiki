@@ -14,7 +14,7 @@ the power ON.
 
 Run the printer driver installer included in this package.
 
-1.  Double Click: `POS Setup Package\\Printer\\Epson\\APD\_452cE.exe`
+1.  Double Click: `APD_501_T88V.exe`
 
 2.  Select Option: Minimum (Recommended)
 
