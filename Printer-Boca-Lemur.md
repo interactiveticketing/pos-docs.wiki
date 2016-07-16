@@ -14,7 +14,7 @@
 
 5.  Select Option: Print directly to the printer
 
-![](.//media/boca-image1.jpg)
+![](.//media/bocaimage1.png)
 
 
 ## Configure PRINTER (aka Driver) Mode
