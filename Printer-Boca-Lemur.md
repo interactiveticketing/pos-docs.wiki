@@ -27,7 +27,7 @@ the Boca Windows Driver software.
 
 1.  The Factory menu can be accessed by holding down the **Menu** and
     **Choices** button simultaneously for about three seconds.
-    “**FACTORY MENU!**” will appear on the display.
+    `FACTORY MENU!` will appear on the display.
 
 2.  Use the **Menu/Test** buttons to move forward/backward through the
     list of Factory Configuration Items looking for `USB DEVICE TYPE`.
