@@ -1,6 +1,6 @@
 8/9/2012
 
-![](.//media/image02.png)
+![](.//images/image02.png)
 
   **Hardware**               **Manufacturer / Part number**
   -------------------------- --------------------------------

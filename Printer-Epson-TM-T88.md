@@ -1,6 +1,6 @@
 8/28/2013
 
-![](./media/epson-image08.png)
+![](./images/epson-image08.png)
 
   **Hardware**                     **Manufacturer / Part number**
   -------------------------------- --------------------------------
@@ -24,9 +24,9 @@ Run the printer driver installer included in this package.
 
 5.  Select Port Type: Create a USB port
 
-![](./media/epson-image09.png) ![](./media/epson-image13.png)
+![](./images/epson-image09.png) ![](./images/epson-image13.png)
 
-![](./media/epson-image11.png)![](./media/epson-image12.png)
+![](./images/epson-image11.png)![](./images/epson-image12.png)
 
 ## Configure Epson (disable spooling)
 
@@ -40,7 +40,7 @@ Run the printer driver installer included in this package.
 
 5.  Select Option: Print directly to the printer
 
-![](./media/epson-image06.png)
+![](./images/epson-image06.png)
 
 ## Configure POS Application
 
@@ -52,4 +52,4 @@ Select Option Name: EPSON TM-T88IV Receipt OR EPSON TM-T88V Receipt
 
 Select Option Layout: portrait OR landscape
 
-![](./media/epson-image07.png)
+![](./images/epson-image07.png)

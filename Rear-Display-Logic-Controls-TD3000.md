@@ -1,6 +1,6 @@
 8/8/2012
 
-![](./lcd/media/image09.jpg)
+![](./images/lcd-image09.jpg)
 
   **Hardware**            **Manufacturer / Part number**
   ----------------------- --------------------------------
@@ -12,7 +12,7 @@
 
 2.  Click next with all of the default options until completed.
 
-![](./lcd/media/image08.png)![](./lcd/media/image05.png)![](./lcd/media/image03.png)
+![](./images/lcd-image08.png)![](./images/lcd-image05.png)![](./images/lcd-image03.png)
 
 ## Configure POS Application
 
@@ -22,4 +22,4 @@ Select Option: Logic Controls TD3000
 
 Enter Default Rear Display Port: COM3
 
-![](./lcd/media/image06.png)
+![](./images/lcd-image06.png)

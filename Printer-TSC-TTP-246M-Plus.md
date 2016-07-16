@@ -1,6 +1,6 @@
 Updated: 8/28/2013
 
-![](./tsc/media/image18.jpg)
+![](.//images/tsc-image18.jpg)
 
   **Hardware**        **Manufacturer / Part number**
   ------------------- --------------------------------
@@ -12,16 +12,16 @@ Updated: 8/28/2013
 
 2.  Double-Click Installer: `TSC_7.2.3_M-0.exe`
 
-![](./tsc/media/image03.png)![](./tsc/media/image16.png)![](./tsc/media/image06.png)![](./tsc/media/image14.png)
+![](.//images/tsc-image03.png)![](.//images/tsc-image16.png)![](.//images/tsc-image06.png)![](.//images/tsc-image14.png)
 
 Note: The printer and USB port should be identified automatcally and
 listed under the option:
 
 Select the printer driver to install.
 
-![](./tsc/media/image11.png)
+![](.//images/tsc-image11.png)
 
-![](./tsc/media/image19.png)![](./tsc/media/image12.png)
+![](.//images/tsc-image19.png)![](.//images/tsc-image12.png)
 
 ## Configure TSC (disable spooling)
 
@@ -35,7 +35,7 @@ Select the printer driver to install.
 
 5.  Select Option: Print directly to the printer
 
-> ![](./tsc/media/image13.png)
+> ![](.//images/tsc-image13.png)
 
 ## Configure POS Application
 
@@ -45,6 +45,6 @@ Select the printer driver to install.
 
 3.  Contact [*support@interactiveticketing.com*](mailto:support@interactiveticketing.com) for further TSC settings for your event.
 
-![](./tsc/media/image15.png)
+![](.//images/tsc-image15.png)
 
 

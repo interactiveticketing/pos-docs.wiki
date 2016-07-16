@@ -1,6 +1,6 @@
 10/13/2014
 
-![](.//media/image02.jpg)
+![](.//images/image02.jpg)
 
 ## Install Driver
 
@@ -20,7 +20,7 @@
 
 5.  Select Option: **Print directly to the printer**
 
-![](.//media/bocaimage1.png)
+![](.//images/bocaimage1.png)
 
 
 ## Configure PRINTER (aka Driver) Mode
@@ -82,4 +82,4 @@ quality.
 
 4.  Press **MENU** until you reach `EXIT AND SAVE` and press **TEST**.
 
-![](.//media/image03.jpg)
+![](.//images/image03.jpg)

@@ -1,6 +1,6 @@
 Updated: 8/27/2013
 
-![](./media/citizen-image07.png)
+![](./images/citizen-image07.png)
 
   **Hardware**            **Manufacturer / Part number**
   ----------------------- --------------------------------
@@ -21,7 +21,7 @@ and turn the power ON.
 
 The printer should be detected and installed automatically.
 
-![](./media/citizen-image04.png)
+![](./images/citizen-image04.png)
 
 ## Configure CITIZEN CT-S651 (disable spooling)
 
@@ -35,7 +35,7 @@ The printer should be detected and installed automatically.
 
 5.  Select Option: Print directly to the printer
 
-![](./media/citizen-image05.png)
+![](./images/citizen-image05.png)
 
 ## Configure POS Application
 
@@ -45,4 +45,4 @@ Checkbox Item: CITIZEN
 
 Select Option: CITIZEN CT-S651
 
-![](./media/citizen-image03.png)
+![](./images/citizen-image03.png)
