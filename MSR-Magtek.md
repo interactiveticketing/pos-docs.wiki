@@ -2,13 +2,7 @@
 
 ![](.//media/image01.jpg)
 
-|-----------------|-----------------------------------------------|
-| Hardware        | Hardware IDs                                  |
-|-----------------|-----------------------------------------------|
-| Magtek Mini MSR | 210401102                                     |
-|                 | 21040140                                      |
-|                 | (Others may be compatible or added by request)|
-|-----------------|-----------------------------------------------|
+* Part Numbers: `210401102`, `21040140` (Others may be compatible or added by request)
 
 ## Enable HID Mode
 
