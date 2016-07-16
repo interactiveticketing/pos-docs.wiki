@@ -2,7 +2,7 @@
 
 ![](.//media/image02.jpg)
 
-## Configure Epson (disable spooling)
+## Disable Spooling
 
 1.  Navigate Menu: **Start** -&gt; **Devices and Printers**
 
