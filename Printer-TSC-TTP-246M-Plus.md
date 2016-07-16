@@ -10,7 +10,7 @@ Updated: 8/28/2013
 
 1.  Connect the TSC Printer USB to the POS computer and power on the printer.
 
-2.  Double-Click Installer:\POS Setup Package\\Printer\\TSC TTP-246M Plus\\download\_153TSC\_7.2\_M-1.exe
+2.  Double-Click Installer: `\POS Setup Package\\Printer\\TSC TTP-246M Plus\\download\_153TSC\_7.2\_M-1.exe`
 
 ![](./tsc/media/image03.png)![](./tsc/media/image16.png)![](./tsc/media/image06.png)![](./tsc/media/image14.png)
 

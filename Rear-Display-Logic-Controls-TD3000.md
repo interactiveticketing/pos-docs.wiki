@@ -8,7 +8,7 @@
 
 ## Rear Display Driver Installation
 
-1.  Double Click: POS Setup Package\\Rear Display Logic Controls TD3000\\lcild\_v207.msi
+1.  Double Click: `POS Setup Package\\Rear Display Logic Controls TD3000\\lcild\_v207.msi`
 
 2.  Click next with all of the default options until completed.
 
