@@ -4,15 +4,15 @@
 
 ## Configure Epson (disable spooling)
 
-1.  Navigate Menu: Start -&gt; Devices and Printers
+1.  Navigate Menu: **Start** -&gt; **Devices and Printers**
 
 2.  Double-click the Boca Printer
 
-3.  Navigate Menu: Printer -&gt; Properties
+3.  Navigate Menu: **Printer** -&gt; **Properties**
 
-4.  Select Tab: Advanced
+4.  Select Tab: **Advanced**
 
-5.  Select Option: Print directly to the printer
+5.  Select Option: **Print directly to the printer**
 
 ![](.//media/bocaimage1.png)
 
@@ -30,11 +30,10 @@ the Boca Windows Driver software.
     “**FACTORY MENU!**” will appear on the display.
 
 2.  Use the **Menu/Test** buttons to move forward/backward through the
-    list of Factory Configuration Items looking for “**USB DEVICE
-    TYPE**”.
+    list of Factory Configuration Items looking for `USB DEVICE TYPE`.
 
-3.  Use the **Choices** button to toggle between “HID” and “PRINTER”.
-    When **PRINTER** is displayed press the **Test** button twice to
+3.  Use the **Choices** button to toggle between `HID` and `PRINTER`.
+    When `PRINTER` is displayed press the **Test** button twice to
     select and save the change. The printer will re-initialize and
     install itself as an HID.
 
@@ -50,14 +49,13 @@ HID mode enables direct communication without requiring the installation
 of any Windows Driver software.
 
 1.  The Factory menu can be accessed by holding down the **Menu** and
-    **Choices** button simultaneously for about three seconds.
-    “**FACTORY MENU!**” will appear on the display.
+    **Choices** button simultaneously for about three seconds. 
+    `FACTORY MENU!` will appear on the display.
 
 2.  Use the **Menu/Test** buttons to move forward/backward through the
-    list of Factory Configuration Items looking for “**USB DEVICE
-    TYPE**”.
+    list of Factory Configuration Items looking for `USB DEVICE TYPE`.
 
-3.  Use the **Choices** button to toggle between “HID” and “PRINTER”.
+3.  Use the **Choices** button to toggle between `HID` and `PRINTER`.
     When **HID** is displayed press the **Test** button twice to
     select and save the change. The printer will re-initialize and
     install itself as an HID.
@@ -69,14 +67,13 @@ quality.
 
 1.  Press both **MENU** and **TEST** switches simultaneously for about 3
     seconds (pressing **MENU** slightly before **TEST** helps avoid
-    printing off a test by accident). The LCD window displays
-    **OPERATOR MENU.**
+    printing off a test by accident). The LCD window displays `OPERATOR MENU`.
 
-2.  Press **MENU** button until you reach **PRINT INTENSITY**.
+2.  Press **MENU** button until you reach `PRINT INTENSITY`.
 
-3.  Press **CHOICES** until you reach **MED DARK** and press **TEST** to
+3.  Press **CHOICES** until you reach `MED DARK` and press **TEST** to
     select it.
 
-4.  Press **MENU** until you reach **EXIT AND SAVE** and press **TEST**.
+4.  Press **MENU** until you reach `EXIT AND SAVE` and press **TEST**.
 
 ![](.//media/image03.jpg)
