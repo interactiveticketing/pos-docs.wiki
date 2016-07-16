@@ -22,7 +22,7 @@
 
 1.  Install MSR config tool: `POS Setup Package\Terminal Elo B3\bdr_msr_config\Setup.exe`
 
-2.  Afer install, navigate Menu: Start -&gt; Magswipe Configuration Utility -&gt; Magswipe Configuration Utility
+2.  Afer install, navigate Menu: **Start** -&gt; **Magswipe Configuration Utility** -&gt; **Magswipe Configuration Utility**
 
 3.  Select Option: Reader Interface
 
