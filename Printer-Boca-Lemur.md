@@ -2,26 +2,24 @@
 
 ![](.//media/image02.jpg)
 
-## Configure HID Mode
+## Configure Epson (disable spooling)
 
-How to change the printer from `PRINTER` mode to `HID` mode.
-HID mode enables direct communication without requiring the installation
-of any Windows Driver software.
+1.  Navigate Menu: Start -&gt; Devices and Printers
 
-1.  The Factory menu can be accessed by holding down the **Menu** and
-    **Choices** button simultaneously for about three seconds.
-    “**FACTORY MENU!**” will appear on the display.
+2.  Double-click the Boca Printer
 
-2.  Use the **Menu/Test** buttons to move forward/backward through the
-    list of Factory Configuration Items looking for “**USB DEVICE
-    TYPE**”.
+3.  Navigate Menu: Printer -&gt; Properties
 
-3.  Use the **Choices** button to toggle between “HID” and “PRINTER”.
-    When **HID** is displayed press the **Test** button twice to
-    select and save the change. The printer will re-initialize and
-    install itself as an HID.
+4.  Select Tab: Advanced
+
+5.  Select Option: Print directly to the printer
+
+![](.//media/boca-image1.jpg)
+
 
 ## Configure PRINTER (aka Driver) Mode
+
+**THIS IS THE PREFERRED MODE**
 
 How to change the printer from `HID` mode to `PRINTER` mode.
 PRINTER mode enables driver communication requiring the installation of
@@ -44,6 +42,25 @@ the Boca Windows Driver software.
     and Printers** in order for computer to stop recognizing the
     device as HID and for it to recognize the device and match up with
     the Boca printer driver.
+
+## Configure HID Mode
+
+How to change the printer from `PRINTER` mode to `HID` mode.
+HID mode enables direct communication without requiring the installation
+of any Windows Driver software.
+
+1.  The Factory menu can be accessed by holding down the **Menu** and
+    **Choices** button simultaneously for about three seconds.
+    “**FACTORY MENU!**” will appear on the display.
+
+2.  Use the **Menu/Test** buttons to move forward/backward through the
+    list of Factory Configuration Items looking for “**USB DEVICE
+    TYPE**”.
+
+3.  Use the **Choices** button to toggle between “HID” and “PRINTER”.
+    When **HID** is displayed press the **Test** button twice to
+    select and save the change. The printer will re-initialize and
+    install itself as an HID.
 
 ## Configure Intensity
 

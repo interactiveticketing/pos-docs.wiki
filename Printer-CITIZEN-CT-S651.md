@@ -10,7 +10,7 @@ Updated: 8/27/2013
 
 Run the printer driver installer included in this package.
 
-1.  Double Click: `POS Setup Package\\Printer\\CITIZEN\\CT-S651\\CT-S651\_Software\_Setup`
+1.  Double Click: `POS Setup Package\Printer\CITIZEN\CT-S651\CT-S651\_Software\_Setup`
 
 2.  Click ‘Next’ or ‘Install’ on each step until completed.
 
