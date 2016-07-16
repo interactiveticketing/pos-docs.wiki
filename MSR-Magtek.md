@@ -1,6 +1,6 @@
 1/8/2013
 
-![](.//media/image01.jpg)
+![](.//images/image01.jpg)
 
 * Part Numbers: `210401102`, `21040140` (Others may be compatible or added by request)
 
