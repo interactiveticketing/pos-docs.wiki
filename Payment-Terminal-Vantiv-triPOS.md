@@ -11,9 +11,7 @@
 1.  Using the **Setup Tools**, navigate to the **Vantiv triPOS Setup**.
     > ![](./images/image07.png)![](./images/image06.png)
 
-2.  Click **Install triPOS Service**. Afterward you may begin
-    > configuring the triPOS xml configuration document using the tool’s
-    > form.\
+2.  Click **Install triPOS Service**. Afterward you may begin configuring the triPOS xml configuration document using the tool’s form.
     > ![](./images/image04.png)
 
 ## Install Verifone Driver
