@@ -16,3 +16,11 @@
 
 ## Install Verifone Driver
 Use the **Install VeriFone Driver** button to install the USB drivers.
+
+## Tip
+
+When the Windows triPOS service application connects to the payment terminal, it initializes and updates keys which
+take a couple minutes (every startup).
+
+1.  It is best not to turn off or unplug the payment terminal except when you are shutting down the computer.
+2.  It is best to power on and plug in the payment terminal **before** you startup the computer.
