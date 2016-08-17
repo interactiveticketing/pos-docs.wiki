@@ -1,10 +1,10 @@
 Default Layouts
 ===============
 
-- [Default A](#Default-A)
-- [Default B](#Default-B)
-- [Default C](#Default-C)
-- [Default Receipt Printer A](#Default-Receipt-Printer-A)
+- [Default A](#default-a)
+- [Default B](#default-b)
+- [Default C](#default-c)
+- [Default Receipt Printer A](#default-receipt-printer-a)
 
 # Default A
 ![](./Layouts/DefaultA.png)
