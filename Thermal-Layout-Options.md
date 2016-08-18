@@ -1,3 +1,25 @@
+# Interactive Ticketing Stock
+
+### Front
+![](./images/stock-front.png)
+
+### Back
+![](./images/stock-back.png)
+
+# Thermal Ticket Stock Prices
+Interactive Ticketing offers professionally branded ticket stock.  Ticket stock may be ordered at a rate of **$20 per 1000** tickets (plus shipping).
+
+When the order is placed, we require that you provide the amount you would like to purchase as well as the address you would like them shipped to.
+
+We strongly recommend ordering twice the minimum amount required to accommodate your customers to ensure you don’t run out during your event.
+
+# Next Steps
+Once you decide what you’d like to use for your ticketing system, let our support staff know and we’ll help guide you on adjusting the software settings to work on your thermal printer. Please let us know If you’d like additional information on the ticket stock as well.
+
+Call 877-253-5676 or email learn.more@interactiveticketing.com today!
+
+
+
 # Default A
 ![](./Layouts/DefaultA.png)
 
