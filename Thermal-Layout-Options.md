@@ -1,3 +1,42 @@
+# Default A
+![](./Layouts/DefaultA.png)
+
+# Default B
+![](./Layouts/DefaultB.png)
+
+# Default C
+![](./Layouts/DefaultC.png)
+
+# Default Receipt Printer A
+![](./Layouts/DefaultReceiptPrinterA.png)
+
+# Custom A
+![](./Layouts/CustomA.png)
+
+# Custom B
+![](./Layouts/CustomB.png)
+
+# Custom C
+![](./Layouts/CustomC.png)
+
+# Custom D
+![](./Layouts/CustomD.png)
+
+# Custom E
+![](./Layouts/CustomE.png)
+
+# Custom F
+![](./Layouts/CustomF.png)
+
+# Custom G
+![](./Layouts/CustomG.png)
+
+# Custom H
+![](./Layouts/CustomH.png)
+
+# Custom Receipt Printer A
+![](./Layouts/CustomReceiptPrinterA.png)
+
 # Interactive Ticketing Stock
 
 ### Front
@@ -17,44 +56,3 @@ We strongly recommend ordering twice the minimum amount required to accommodate 
 Once you decide what you’d like to use for your ticketing system, let our support staff know and we’ll help guide you on adjusting the software settings to work on your thermal printer. Please let us know If you’d like additional information on the ticket stock as well.
 
 Call 877-253-5676 or email learn.more@interactiveticketing.com today!
-
-
-# Layouts
-## Default A
-![](./Layouts/DefaultA.png)
-
-## Default B
-![](./Layouts/DefaultB.png)
-
-## Default C
-![](./Layouts/DefaultC.png)
-
-## Default Receipt Printer A
-![](./Layouts/DefaultReceiptPrinterA.png)
-
-## Custom A
-![](./Layouts/CustomA.png)
-
-## Custom B
-![](./Layouts/CustomB.png)
-
-## Custom C
-![](./Layouts/CustomC.png)
-
-## Custom D
-![](./Layouts/CustomD.png)
-
-## Custom E
-![](./Layouts/CustomE.png)
-
-## Custom F
-![](./Layouts/CustomF.png)
-
-## Custom G
-![](./Layouts/CustomG.png)
-
-## Custom H
-![](./Layouts/CustomH.png)
-
-## Custom Receipt Printer A
-![](./Layouts/CustomReceiptPrinterA.png)
