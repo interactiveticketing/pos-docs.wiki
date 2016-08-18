@@ -19,42 +19,42 @@ Once you decide what you’d like to use for your ticketing system, let our supp
 Call 877-253-5676 or email learn.more@interactiveticketing.com today!
 
 
-
-# Default A
+# Layouts
+## Default A
 ![](./Layouts/DefaultA.png)
 
-# Default B
+## Default B
 ![](./Layouts/DefaultB.png)
 
-# Default C
+## Default C
 ![](./Layouts/DefaultC.png)
 
-# Default Receipt Printer A
+## Default Receipt Printer A
 ![](./Layouts/DefaultReceiptPrinterA.png)
 
-# Custom A
+## Custom A
 ![](./Layouts/CustomA.png)
 
-# Custom B
+## Custom B
 ![](./Layouts/CustomB.png)
 
-# Custom C
+## Custom C
 ![](./Layouts/CustomC.png)
 
-# Custom D
+## Custom D
 ![](./Layouts/CustomD.png)
 
-# Custom E
+## Custom E
 ![](./Layouts/CustomE.png)
 
-# Custom F
+## Custom F
 ![](./Layouts/CustomF.png)
 
-# Custom G
+## Custom G
 ![](./Layouts/CustomG.png)
 
-# Custom H
+## Custom H
 ![](./Layouts/CustomH.png)
 
-# Custom Receipt Printer A
+## Custom Receipt Printer A
 ![](./Layouts/CustomReceiptPrinterA.png)
