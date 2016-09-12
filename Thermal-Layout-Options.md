@@ -1,5 +1,6 @@
 # Default A
 ![](./Layouts/DefaultA.png)
+![](./Layouts/DefaultReceipt.png)
 
 # Default B
 ![](./Layouts/DefaultB.png)
@@ -9,9 +10,11 @@
 
 # Default Receipt Printer A
 ![](./Layouts/DefaultReceiptPrinterA.png)
+![](./Layouts/DefaultReceiptPrinterReceipt.png)
 
 # Custom A
 ![](./Layouts/CustomA.png)
+![](./Layouts/CustomAReceipt.png)
 
 # Custom B
 ![](./Layouts/CustomB.png)
@@ -33,6 +36,10 @@
 
 # Custom H
 ![](./Layouts/CustomH.png)
+
+# Custom I
+![](./Layouts/CustomI.png)
+![](./Layouts/CustomIReceipt.png)
 
 # Custom Receipt Printer A
 ![](./Layouts/CustomReceiptPrinterA.png)
