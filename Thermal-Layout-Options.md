@@ -41,6 +41,9 @@
 ![](./Layouts/CustomI.png)
 ![](./Layouts/CustomIReceipt.png)
 
+# Custom J
+![](./Layouts/CustomJ.png)
+
 # Custom Receipt Printer A
 ![](./Layouts/CustomReceiptPrinterA.png)
 
