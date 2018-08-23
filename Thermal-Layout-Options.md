@@ -56,7 +56,7 @@
 ![](./images/stock-back.png)
 
 # Thermal Ticket Stock Prices
-Interactive Ticketing offers professionally branded ticket stock.  Ticket stock may be ordered at a rate of **$20 per 1000** tickets (plus shipping).
+Interactive Ticketing offers professionally branded ticket stock.  Ticket stock may be ordered at a rate of **$30 per 1000** tickets (plus shipping).
 
 When the order is placed, we require that you provide the amount you would like to purchase as well as the address you would like them shipped to.
 
