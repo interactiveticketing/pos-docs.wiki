@@ -1,6 +1,4 @@
-**Model DT039-50**
-
-Helpful video: https://www.youtube.com/watch?v=cp4J93Y-EkE 
+# Model DT039-50**
 
 ## Calibrate Media Sensor
 
@@ -42,3 +40,4 @@ From the **Options** tab set a stronger **Darkness** like shown.
 
 ![image 10](./images/pdc/image10.jpg)
 
+Helpful video: <https://www.youtube.com/watch?v=cp4J93Y-EkE>
