@@ -38,6 +38,12 @@ From the **Options** tab set a stronger **Darkness** like shown.
 
 ![image 9](./images/pdc/image9.png)
 
-![image 10](./images/pdc/image10.jpg)
+## Setup POS Application
+
+In the POS **Settings** select the printer and options as shown below.
+
+![image 10](./images/pdc/image10.png)
+
+![image 11](./images/pdc/image11.jpg)
 
 Helpful video: <https://www.youtube.com/watch?v=cp4J93Y-EkE>
