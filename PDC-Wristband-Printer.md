@@ -1,4 +1,4 @@
-# Model DT039-50**
+# Model DT039-50
 
 ## Calibrate Media Sensor
 
